@@ -1,0 +1,1 @@
+UPDATE blog_posts SET status = 'scheduled', published_at = NULL, published_url = NULL, platform_post_id = NULL, scheduled_at = now() WHERE id = 'c958c5c8-dc57-4838-af3b-963ac98eed9e';

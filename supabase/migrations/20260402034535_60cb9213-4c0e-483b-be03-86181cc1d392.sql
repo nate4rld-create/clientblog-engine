@@ -1,0 +1,1 @@
+UPDATE blog_posts SET slug = 'top-guide-home-remodeling-sacramento-right-general-contractor' WHERE id = 'c958c5c8-dc57-4838-af3b-963ac98eed9e';
