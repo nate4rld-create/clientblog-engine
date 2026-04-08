@@ -56,7 +56,6 @@ export const ClientIntegrations = ({ clientId }: { clientId: string }) => {
   return (
     <div className="space-y-4">
       <div className="flex justify-end gap-2">
-        <Button variant="outline" size="sm" onClick={() => addIntegration("lovable")}><Plus className="h-4 w-4 mr-1" />Lovable</Button>
         <Button variant="outline" size="sm" onClick={() => addIntegration("wordpress")}><Plus className="h-4 w-4 mr-1" />WordPress</Button>
         <Button variant="outline" size="sm" onClick={() => addIntegration("webflow")}><Plus className="h-4 w-4 mr-1" />Webflow</Button>
         <Button variant="outline" size="sm" onClick={() => addIntegration("shopify")}><Plus className="h-4 w-4 mr-1" />Shopify</Button>
@@ -83,7 +82,7 @@ const IntegrationCard = ({ integration, onSave, onTest, saving }: { integration:
     collection_id: integration.collection_id || "",
   });
 
-  const platformLabels: Record<string, string> = { lovable: "Lovable", wordpress: "WordPress", webflow: "Webflow", shopify: "Shopify", rest_api: "REST API", manual: "Manual" };
+  const platformLabels: Record<string, string> = { wordpress: "WordPress", webflow: "Webflow", shopify: "Shopify", rest_api: "REST API", manual: "Manual" };
 
   return (
     <Card>

@@ -29,7 +29,7 @@ const Integrations = () => {
   }, [workspace, isAdmin, adminChecked]);
 
   const getClientName = (id: string) => clients.find((c) => c.id === id)?.business_name || "";
-  const platformLabels: Record<string, string> = { lovable: "Lovable", wordpress: "WordPress", webflow: "Webflow", shopify: "Shopify", rest_api: "REST API", manual: "Manual" };
+  const platformLabels: Record<string, string> = { wordpress: "WordPress", webflow: "Webflow", shopify: "Shopify", rest_api: "REST API", manual: "Manual" };
 
   return (
     <div className="space-y-6 animate-fade-in">
